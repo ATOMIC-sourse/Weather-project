@@ -3,7 +3,7 @@ from deep_translator import GoogleTranslator
 import requests
 import geocoder
 
-APIkey = '217ffcacbc9244174046c51fa7739a09'
+APIkey = 'APIkey'
 location = geocoder.ip('me')
 lat = location.lat
 lon = location.lng
